@@ -1,10 +1,16 @@
 import assert from 'node:assert/strict';
 import {sourceFor} from '../daily/sources.js';
 
-for (const source of ['dlegameshub','dailygamehub','dledir','qorble','krillionverse','dailygamesatlas','newgamemap']) {
+for (const host of [
+  'dlegameshub.com','dailygamehub.com','dledir.com','qorble.com','krillionverse.com',
+  'dailygamesatlas.com','newgamemap.com','playlin.io','findle.org','dleslist.com',
+  'listdle.com','todaysdailies.com','browsergamesdaily.org'
+]) {
+  const source = host.split('.')[0];
   assert.equal(sourceFor(source, ''), source);
-  assert.equal(sourceFor(null, 'https://www.'+source+'.com/game?abc=123'), source);
-  assert.equal(sourceFor(null, 'https://'+source+'.com/'), source);
+  assert.equal(sourceFor(null, 'https://www.'+host+'/game?abc=123'), source);
+  assert.equal(sourceFor(null, 'https://'+host+'/'), source);
+  assert.equal(sourceFor(null, 'https://'+host+'.example.org/'), 'mosatess_web');
 }
 assert.equal(sourceFor(null, 'https://krilldex.com/'), 'dles');
 assert.equal(sourceFor(null, 'https://dles.today/'), 'dles');

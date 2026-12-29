@@ -8,7 +8,13 @@ const sources = new Map([
   ['qorble.com', 'qorble'],
   ['krillionverse.com', 'krillionverse'],
   ['dailygamesatlas.com', 'dailygamesatlas'],
-  ['newgamemap.com', 'newgamemap']
+  ['newgamemap.com', 'newgamemap'],
+  ['playlin.io', 'playlin'],
+  ['findle.org', 'findle'],
+  ['dleslist.com', 'dleslist'],
+  ['listdle.com', 'listdle'],
+  ['todaysdailies.com', 'todaysdailies'],
+  ['browsergamesdaily.org', 'browsergamesdaily']
 ]);
 const allowed = new Set(['friend', ...sources.values()]);
 export function sourceFor(tag, referrer) {
