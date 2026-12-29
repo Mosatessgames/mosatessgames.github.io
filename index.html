@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mosatess Games</title>
+<meta name="description" content="Play today's free tile puzzle in your browser, or explore Mosatess on Android to unlock a gallery of fantasy art.">
+<link rel="canonical" href="https://mosatessgames.github.io/">
+<meta property="og:site_name" content="Mosatess Games">
+<meta property="og:title" content="Mosatess Games">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mosatessgames.github.io/">
+<meta property="og:image" content="https://mosatessgames.github.io/daily/mosatess.png">
+<meta name="theme-color" content="#fff8ed">
+<link rel="icon" href="daily/icon.png">
+<link rel="stylesheet" href="studio.css">
+<script type="module" src="studio.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Mosatess Games","url":"https://mosatessgames.github.io/"}</script>
+</head>
+<body>
+<header>
+  <h1><img src="daily/icon.png" width="48" height="48" alt="">Mosatess Games</h1>
+  <select id="lang" aria-label="Language"><option value="en">EN</option><option value="uk">UA</option><option value="ru">RU</option><option value="es">ES</option><option value="pt">PT</option></select>
+</header>
+<main id="games">
+  <a id="puzzle" href="daily/">
+    <div class="art tiles"><div id="mini" aria-hidden="true"></div></div>
+    <section>
+      <small id="dailyTag">Free browser puzzle</small>
+      <h2>Mosatess Daily</h2>
+      <p id="dailyText">Rotate the corners to match the pattern. A new puzzle every day.</p>
+      <strong><span id="dailyButton">Play today's puzzle</span><span aria-hidden="true"> →</span></strong>
+    </section>
+  </a>
+  <a id="android" href="https://play.google.com/store/apps/details?id=com.mosatess.puzzle">
+    <div class="art picture"><img src="daily/kitten.jpg" alt=""></div>
+    <section>
+      <small>Android</small>
+      <h2>Mosatess</h2>
+      <p id="androidText">Turn squares and fit shapes to reveal the pictures in your gallery.</p>
+      <strong><span id="androidButton">View on Google Play</span><span aria-hidden="true"> ↗</span></strong>
+    </section>
+  </a>
+</main>
+<footer>
+  <span>© Mosatess Games</span>
+  <nav><a id="privacy" href="https://vadimpoglazov.github.io/mosatess-privacy/">Privacy policy</a><a id="contact" href="mailto:vadimpoglazov@gmail.com">Support</a></nav>
+</footer>
+</body>
+</html>

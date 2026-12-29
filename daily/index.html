@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mosatess Daily — Free tile rotation puzzle</title>
+<meta name="description" content="Can you match the pattern in just a few turns? Rotate overlapping squares in this free daily logic puzzle. One board for everyone. No sign-up or download.">
+<link rel="canonical" href="https://mosatessgames.github.io/daily/">
+<meta property="og:title" content="Mosatess Daily · Can you match the pattern?">
+<meta property="og:description" content="Four corners. One mosaic. Try today’s tile rotation puzzle in your browser.">
+<meta property="og:image" content="https://mosatessgames.github.io/daily/mosatess.png">
+<meta property="og:site_name" content="Mosatess Games">
+<meta property="og:url" content="https://mosatessgames.github.io/daily/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#fff8ed">
+<link rel="icon" href="./icon.png">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./game.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Mosatess Daily","url":"https://mosatessgames.github.io/daily/","genre":"Puzzle","gamePlatform":"Web browser","isAccessibleForFree":true,"inLanguage":["en","uk","ru","es","pt"],"author":{"@type":"Organization","name":"Mosatess Games"}}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="rotate" viewBox="0 0 24 24"><path d="M21 10a9 9 0 1 0-1 6M21 4v6h-6"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="M3 9h11a7 7 0 0 1 7 7v2M9 3 3 9l6 6"/></symbol>
+<symbol id="send" viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10.5 6-4m-6 7 6 4"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="#ffbe38"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></symbol>
+</defs></svg>
+<header>
+<a href="../" class="brand" aria-label="Mosatess Games"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="wordmark">Mosatess<small>Games</small></span></a>
+<div class="actions">
+<button id="symbols" aria-label="Symbols" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="m17 2 4 7h-8zM3 14h6v6H3zm11 0 6 6m0-6-6 6"/></svg></button>
+<select id="lang" aria-label="Language"><option value="en">EN</option><option value="uk">UA</option><option value="ru">RU</option><option value="es">ES</option><option value="pt">PT</option></select>
+<button id="help"><b>?</b> <span data-t="help">How to play</span></button>
+</div>
+</header>
+<main>
+<section id="intro">
+<div class="kicker"><svg><use href="#sun"/></svg><span id="date">Daily puzzle</span></div>
+<h1 id="title">Match the pattern</h1>
+<div class="explain">
+<div class="sample"><div id="goal"></div><img id="reward" alt=""><strong data-t="target">Target</strong></div>
+<div><p id="prompt">Tap a corner arrow to turn a 3×3 square clockwise. Match the target.</p><span id="best"></span>
+<button id="hint" data-t="hint">Show a hint</button></div>
+</div>
+</section>
+<section class="game" aria-label="Mosatess Daily">
+<div class="frame">
+<div id="board" aria-hidden="true"></div><div id="outline"></div>
+<div id="arrows"></div>
+</div>
+<div class="controls"><strong id="count" role="status"></strong><button id="undo"><svg><use href="#back"/></svg><span data-t="undo">Undo</span></button><button id="reset"><svg><use href="#rotate"/></svg><span data-t="reset">Restart</span></button></div>
+</section>
+<section id="links">
+<button id="share" class="primary"><svg><use href="#send"/></svg><span>Share puzzle</span></button>
+<a id="play" href="https://play.google.com/store/apps/details?id=com.mosatess.puzzle" target="_blank" rel="noopener"><svg viewBox="0 0 22 24" style="stroke:none"><path fill="#19b6ee" d="M1 1 13 12 1 23Z"/><path fill="#34cc79" d="M1 1Q2 0 4 1L17 8.5 12 12Z"/><path fill="#ffba29" d="m12 12 5-3.5 4 2.3q1.6 1.2 0 2.4l-4 2.3Z"/><path fill="#ff4d63" d="m1 23 11-11 5 3.5L4 23Q2 24 1 23"/></svg>Google Play</a>
+</section>
+</main>
+<noscript>Please enable JavaScript to play the daily puzzle.</noscript>
+<footer><span data-t="more">In the Android game, fit shapes and restore fantasy art.</span><nav><a data-t="privacy" href="https://vadimpoglazov.github.io/mosatess-privacy/">Privacy policy</a><a data-t="contact" href="mailto:vadimpoglazov@gmail.com">Support</a></nav></footer>
+<dialog id="instructions"><h2 data-t="help">How to play</h2><p id="rules"></p><p id="timing"></p><form method="dialog"><button class="primary" data-t="got">Got it</button></form></dialog>
+<dialog id="manual"><textarea readonly rows="4" aria-label="Share link"></textarea><form method="dialog"><button class="primary" data-t="got">Got it</button></form></dialog>
+<div id="toast" role="status"></div>
+</body></html>
