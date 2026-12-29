@@ -14,7 +14,8 @@ const sources = new Map([
   ['dleslist.com', 'dleslist'],
   ['listdle.com', 'listdle'],
   ['todaysdailies.com', 'todaysdailies'],
-  ['browsergamesdaily.org', 'browsergamesdaily']
+  ['browsergamesdaily.org', 'browsergamesdaily'],
+  ['github.com', 'github']
 ]);
 const allowed = new Set(['friend', ...sources.values()]);
 export function sourceFor(tag, referrer) {

@@ -4,7 +4,7 @@ import {sourceFor} from '../daily/sources.js';
 for (const host of [
   'dlegameshub.com','dailygamehub.com','dledir.com','qorble.com','krillionverse.com',
   'dailygamesatlas.com','newgamemap.com','playlin.io','findle.org','dleslist.com',
-  'listdle.com','todaysdailies.com','browsergamesdaily.org'
+  'listdle.com','todaysdailies.com','browsergamesdaily.org','github.com'
 ]) {
   const source = host.split('.')[0];
   assert.equal(sourceFor(source, ''), source);
