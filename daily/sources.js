@@ -15,7 +15,14 @@ const sources = new Map([
   ['listdle.com', 'listdle'],
   ['todaysdailies.com', 'todaysdailies'],
   ['browsergamesdaily.org', 'browsergamesdaily'],
-  ['github.com', 'github']
+  ['github.com', 'github'],
+  ['youtube.com', 'youtube'],
+  ['m.youtube.com', 'youtube'],
+  ['youtu.be', 'youtube'],
+  ['instagram.com', 'instagram'],
+  ['l.instagram.com', 'instagram'],
+  ['tiktok.com', 'tiktok'],
+  ['vm.tiktok.com', 'tiktok']
 ]);
 const allowed = new Set(['friend', ...sources.values()]);
 export function sourceFor(tag, referrer) {
